@@ -54,8 +54,8 @@ Aplikasi pengelolaan arsip surat berbasis web yang dibangun dengan Laravel dan B
 1. Clone repositori
 
     ```bash
-    git clone https://github.com/MochNad/arsip-surat.git
-    cd arsip-surat
+    git clone https://github.com/masfudindc/arsip-surat-main.git
+    cd arsip-surat-main
     ```
 
 2. Install dependensi PHP
@@ -161,7 +161,7 @@ Aplikasi pengelolaan arsip surat berbasis web yang dibangun dengan Laravel dan B
 
 ## Teknologi yang Digunakan
 
--   Laravel 10
+-   Laravel 12
 -   Bootstrap 5
 -   PDF.js
 -   MySQL/MariaDB
@@ -169,14 +169,13 @@ Aplikasi pengelolaan arsip surat berbasis web yang dibangun dengan Laravel dan B
 -   AJAX untuk live search
 -   Responsive Design
 
-## Support
+## Profil Pengembang
 
 Untuk bantuan dan pertanyaan, silakan hubungi:
 
--   Email: mochammadnadiraflimaulana@gmail.com
+-   Nama: Masfudin Dwi Cahyo
+-   NIM: 2141720010
+-   Email: masfudindc@gmail.com
 -   Jurusan: Teknologi Informasi
 -   Program Studi: D4 Teknik Informatika
-
-## Lisensi
-
-Copyright © 2025.
+-   Tanggal Pembuatan: 08 Oktober 2025
